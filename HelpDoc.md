@@ -416,7 +416,7 @@ class PermissionsAspect {
     /**
      * 方法切入点
      */
-    @Pointcut("execution(@com.hjq.demo.aop.Permissions * *(..))")
+    @Pointcut("execution(@com.fay.demo.aop.Permissions * *(..))")
     fun method() {}
 
     /**
